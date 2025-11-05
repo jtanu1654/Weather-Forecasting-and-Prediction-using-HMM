@@ -1,4 +1,4 @@
-# Jaipur Hourly Weather — Hidden Markov Model (HMM)
+# Weather Forecasting and Prediction— Hidden Markov Model (HMM)
 
 This repository contains a small project that uses a Gaussian Hidden Markov Model (via `hmmlearn`) to infer hidden hourly weather states from historical hourly weather data for Jaipur.
 
